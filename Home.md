@@ -18,7 +18,7 @@ Let's explain how it works through a simple example applying Contraction. Revisi
 
 http://review-and-contract.googlecode.com/files/Ontology.jpeg' align='middle' width='320' height='300' />
 
-We go to the menu Window - View - Misc views, select Contraction and then the ontology we built. The plug-in appears under the label Contraction and, on its bottom, there is a blank editor. That's where we write the information we want to contract from the ontology, using the Manchester OWL Syntax. If you don't know it, there is an introductory guide here.
+We go to the menu Window - View - Misc views, select Contraction and then the ontology we built. The plug-in appears under the label Contraction and, on its bottom, there is a blank editor. That's where we write the information we want to contract from the ontology, using the Manchester OWL Syntax. If you don't know what it is about, you can check the respective [W3C wiki](https://www.w3.org/2007/OWL/wiki/ManchesterSyntax) and a also the [paper](http://webont.org/owled/2006/acceptedLong/submission_9.pdf) that published it.
 
 Suppose that in our ontology we don't want penguins to be represented as flying animals. So, we should contract the information that Penguin is a subclass of FlyingAnimal. We write "Penguin SubClassOf FlyingAnimal" and click the button Next. Before clicking Next, it should be like this:
 
